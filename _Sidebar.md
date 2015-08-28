@@ -13,5 +13,5 @@
 - **[[Custom Keyboard Shortcuts]]**<br>
 <br>
 - **Translation**
- - **[[Translation-FAQ]]**
+ - **[[Translation FAQ]]**
  - **[Hall of Fame](https://github.com/tooomm/Cockatrice/wiki/Translator-Hall-of-Fame)**<br>
