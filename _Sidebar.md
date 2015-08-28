@@ -1,13 +1,12 @@
-- [[Home]]
-- [[Compiling Cockatrice]]
-- [[Custom Cards & Sets]]
-- [[Custom Download URLs]]
-- [[Custom Keyboard Shortcuts]]
-- [[Debugging]]
-- [[Frequently Asked Questions]]
-- [[Getting Started]]
-- [[Setting up Servatrice]]
-- [[Translation FAQ]]
-- [[Translator Hall of Fame]]
-- [[Troubleshooting]]
-- [[Updating Your Card Database]]
+- **[[Compiling Cockatrice]]**
+- **[[Custom Cards & Sets]]**
+- **[[Custom Download URLs]]**
+- **[[Custom Keyboard Shortcuts]]**
+- **[[Debugging]]**
+- **[[Frequently Asked Questions]]**
+- **[[Getting Started]]**
+- **[[Setting up Servatrice]]**
+- **[[Translation FAQ]]**
+- **[[Translator Hall of Fame]]**
+- **[[Troubleshooting]]**
+- **[[Updating Your Card Database]]**
