@@ -3,7 +3,6 @@
 - **[[Compiling Cockatrice]]**
 - **[[Setting up Servatrice]]**<br>
 <br>
-- **Help**
  - **[[Frequently Asked Questions]]**
  - **[[Troubleshooting]]**
  - **[[Debugging]]**<br>
