@@ -8,7 +8,6 @@
 - **[[Debugging]]**<br>
 
 - **[[Updating Your Card Database]]**
-
 <br>
 - **Customization**
  - **[[Custom Cards & Sets]]**
