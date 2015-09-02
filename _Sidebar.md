@@ -6,11 +6,13 @@
 - **[[Frequently Asked Questions]]**
 - **[[Troubleshooting]]**
 - **[[Debugging]]**<br>
-<br>
-- **[[Updating Your Card Database]]**
-- **[[Custom Cards & Sets]]**
-- **[[Custom Download URLs]]**
-- **[[Custom Keyboard Shortcuts]]**<br>
+
+- **[[Updating Your Card Database]]**<br>
+
+- **Customization**
+ - **[[Custom Cards & Sets]]**
+ - **[[Custom Download URLs]]**
+ - **[[Custom Keyboard Shortcuts]]**<br>
 <br>
 - **Translation**
  - **[Translator FAQ](https://github.com/tooomm/Cockatrice/wiki/Translation-FAQ)**
