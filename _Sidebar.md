@@ -3,9 +3,10 @@
 - **[[Compiling Cockatrice]]**
 - **[[Setting up Servatrice]]**<br>
 <br>
-- **[[Frequently Asked Questions]]**
-- **[[Troubleshooting]]**
-- **[[Debugging]]**<br>
+-**Help & Support**
+ - **[[Frequently Asked Questions]]**
+ - **[[Troubleshooting]]**
+ - **[[Debugging]]**<br>
 <br>
 - **[[Updating Your Card Database]]**<br>
 <br>
