@@ -6,14 +6,14 @@
 - **[[Frequently Asked Questions]]**
 - **[[Troubleshooting]]**
 - **[[Debugging]]**<br>
-
+<br>
 - **[[Updating Your Card Database]]**<br>
-
-- **Customization**
+<br>
+- **Customization**<br>
  - **[[Custom Cards & Sets]]**
  - **[[Custom Download URLs]]**
  - **[[Custom Keyboard Shortcuts]]**<br>
 <br>
-- **Translation**
+- **Translation**<br>
  - **[Translator FAQ](https://github.com/tooomm/Cockatrice/wiki/Translation-FAQ)**
  - **[Hall of Fame](https://github.com/tooomm/Cockatrice/wiki/Translator-Hall-of-Fame)**<br>
