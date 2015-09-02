@@ -7,8 +7,8 @@
 - **[[Troubleshooting]]**
 - **[[Debugging]]**<br>
 
-- **[[Updating Your Card Database]]**
-<br>
+- **[[Updating Your Card Database]]**<br>
+
 - **Customization**
  - **[[Custom Cards & Sets]]**
  - **[[Custom Download URLs]]**
