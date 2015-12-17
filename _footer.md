@@ -1,1 +1,1 @@
-Feel free to contact and connect with us on [Gitter](https://gitter.im/Cockatrice/Cockatrice) and [reddit](https://www.reddit.com/r/Cockatrice/)! <p align='right'>[▲Top ](#)</p>
+Feel free to contact and connect with us on [Gitter](https://gitter.im/Cockatrice/Cockatrice) and [reddit](https://www.reddit.com/r/Cockatrice/)! <p align='right'>[▲ Back to Top](#)</p>
