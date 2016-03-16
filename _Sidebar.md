@@ -4,7 +4,8 @@
 - **[[Setting up Servatrice]]**<br>
 <br>
 - **[[Updating Your Card Database]]**<br>
-<br>
+
+<hr>
 - **Customization**<br>
  - **[[Custom Cards & Sets]]**
  - **[[Custom Download URLs]]**
