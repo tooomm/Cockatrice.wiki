@@ -5,5 +5,7 @@
 
 <br>
 <pre>
-info box for new and unexperienced users which are looking for (self)help (-->faq,troubleshoot) and how to create an issue on github
+info box for new and unexperienced users which are looking for
+- (self)help (-->faq,troubleshoot) and
+- how to create an issue on github
 </pre>
