@@ -9,4 +9,8 @@
 info box for new and unexperienced users which are looking for
 - (self)help (-->faq,troubleshoot) and --> `test`
 - how to create an issue on github --> [link](www.link.com)
+
+"Are you coming here as a **user** to solve some problems?"
+
+<sub>**admins** should look [here](...)</sub>
 </pre>
