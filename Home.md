@@ -3,7 +3,7 @@
 
 <p align='center'>Please check out any of our pages on the sidebar for assistance!</p>
 
-
+<br>
 <pre>
 info box for new and unexperienced users which are looking for (self)help (-->faq,troubleshoot) and how to create an issue on github
 </pre>
