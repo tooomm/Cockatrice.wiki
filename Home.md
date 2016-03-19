@@ -13,3 +13,8 @@ info box for new and unexperienced users which are looking for
 "Are you coming here as a **user** to solve some problems?"
 <sub>**admins** should look [here](...)</sub>
 </pre>
+
+
+| test |
+|:-:|:-:|
+| info box for new and unexperienced users which are looking for<br>(self)help (-->faq,troubleshoot) and --> `test`<br>how to create an issue on github --> [link](www.link.com) |
