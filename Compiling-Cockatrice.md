@@ -22,7 +22,7 @@ If you'd like to compile your own build of Cockatrice instead of using a pre-bui
 
 ## On Windows
 
-####Compiling with Visual Studio Express 2013 using Qt5
+#### Compiling with Visual Studio Express 2013 using Qt5
 Visual Studio 2013 is supported on *Windows 7 SP1* and onwards. How ever once you have compiled the cockatrice client, the cockatrice installer and application can be run from a WindowsXP/Vista machine.
 
 To build Cockatrice, we need the Cockatrice source code, its dependencies and build
